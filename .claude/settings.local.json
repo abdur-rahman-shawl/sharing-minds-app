@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(mv:*)",
+      "WebFetch(domain:www.kibo-ui.com)",
+      "WebFetch(domain:originui.com)",
+      "mcp__supabase__list_tables",
+      "WebSearch",
+      "mcp__supabase__list_projects",
+      "Bash(powershell:*)",
+      "mcp__supabase__execute_sql"
+    ],
+    "deny": []
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "supabase"
+  ]
+}

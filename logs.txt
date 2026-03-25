@@ -1,0 +1,29 @@
+ubuntu@instance-20250914-2351:/home$ ls
+opc  ubuntu
+ubuntu@instance-20250914-2351:/home$ cd ..
+ubuntu@instance-20250914-2351:/$ cd tmp/
+ubuntu@instance-20250914-2351:/tmp$ cd egress/
+ubuntu@instance-20250914-2351:/tmp/egress$ ls
+sessions
+ubuntu@instance-20250914-2351:/tmp/egress$ cd sessions/
+ubuntu@instance-20250914-2351:/tmp/egress/sessions$ ls
+1f769d1d-d026-4a6c-9b80-c65ceccf1c6c
+ubuntu@instance-20250914-2351:/tmp/egress/sessions$ cd 
+ubuntu@instance-20250914-2351:~$ ls
+get-docker.sh  livekit
+ubuntu@instance-20250914-2351:~$ cd ~
+ubuntu@instance-20250914-2351:~$ ls
+get-docker.sh  livekit
+ubuntu@instance-20250914-2351:~$ cd ..
+ubuntu@instance-20250914-2351:/home$ cd ..
+ubuntu@instance-20250914-2351:/$ ls
+bin  boot  dev  etc  home  lib  lib32  lib64  libx32  lost+found  media  mnt  opt  proc  root  run  sbin  snap  srv  swapfile  sys  tmp  usr  var
+ubuntu@instance-20250914-2351:/$ cd tmp
+ubuntu@instance-20250914-2351:/tmp$ cd egress/
+ubuntu@instance-20250914-2351:/tmp/egress$ cd sessions/
+ubuntu@instance-20250914-2351:/tmp/egress/sessions$ ls
+1f769d1d-d026-4a6c-9b80-c65ceccf1c6c
+ubuntu@instance-20250914-2351:/tmp/egress/sessions$ cd 1f769d1d-d026-4a6c-9b80-c65ceccf1c6c/
+ubuntu@instance-20250914-2351:/tmp/egress/sessions/1f769d1d-d026-4a6c-9b80-c65ceccf1c6c$ ls
+2025-10-20T141848.ogg  EG_Qywgj8Zmyi5q.json
+ubuntu@instance-20250914-2351:/tmp/egress/sessions/1f769d1d-d026-4a6c-9b80-c65ceccf1c6c$
